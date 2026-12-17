@@ -26,7 +26,7 @@
     <PackageId>Zeiss.PiWeb.Volume</PackageId>
     <Version>4.0.5</Version>
     <PackageIcon>logo_128x128.png</PackageIcon>
-    <PackageLicenseFile>LICENSE.txt</PackageLicenseFile>
+    <PackageLicenseExpression>BSD-3-Clause</PackageLicenseExpression>
     <PackageProjectUrl>https://github.com/ZEISS-PiWeb/PiWeb-Volume</PackageProjectUrl>
     <PackageRequireLicenseAcceptance>true</PackageRequireLicenseAcceptance>
     <RepositoryUrl>https://github.com/ZEISS-PiWeb/PiWeb-Volume.git</RepositoryUrl>
